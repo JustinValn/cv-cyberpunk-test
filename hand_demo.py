@@ -9,7 +9,7 @@ import numpy as np
 
 from models import get_model
 
-## CV Cyberpunk Edgerunners effect using Google's Mediapipe, allowing
+## Computer Vision Cyberpunk Edgerunners effect using Google's Mediapipe, allowing
 ## the effect using hand gestures to activate.
 
 ## Download the models locally, offline mode comptabile
